@@ -13,3 +13,11 @@
 
 Develop practical skills in Software Quality Assurance,
 Functional Analysis and Project Coordination.
+
+## Git Practice
+
+- [x] Create a branch
+- [ ] Make changes
+- [ ] Commit changes
+- [ ] Push branch to GitHub
+- [ ] Create Pull Request
